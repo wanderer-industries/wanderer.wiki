@@ -1,16 +1,5 @@
 # Best Practices for Front-End Part of Wanderer
 
-## Table of Contents
-1. [[Common Rules in the Project](https://chatgpt.com/c/67c7ca9f-9e48-8007-954e-45c1e7ec7e45#common-rules-in-the-project)](#common-rules-in-the-project)
-2. [[Styles](https://chatgpt.com/c/67c7ca9f-9e48-8007-954e-45c1e7ec7e45#styles)](#styles)
-   - [[General Styling Rules](https://chatgpt.com/c/67c7ca9f-9e48-8007-954e-45c1e7ec7e45#rules)](#rules)
-3. [[Code Rules](https://chatgpt.com/c/67c7ca9f-9e48-8007-954e-45c1e7ec7e45#code-rules)](#code-rules)
-   - [[ESLint Syntax Rules](https://chatgpt.com/c/67c7ca9f-9e48-8007-954e-45c1e7ec7e45#eslint-syntax-rules)](#eslint-syntax-rules)
-   - [[Best Practices](https://chatgpt.com/c/67c7ca9f-9e48-8007-954e-45c1e7ec7e45#best-practices)](#best-practices)
-   - [[Folder and File Structure](https://chatgpt.com/c/67c7ca9f-9e48-8007-954e-45c1e7ec7e45#folder-and-file-structure)](#folder-and-file-structure)
-4. [[React Part of the Project](https://chatgpt.com/c/67c7ca9f-9e48-8007-954e-45c1e7ec7e45#react-part-of-the-project)](#react-part-of-the-project)
-5. [[Examples](https://chatgpt.com/c/67c7ca9f-9e48-8007-954e-45c1e7ec7e45#examples)](#examples)
-
 ## Common Rules in the Project
 
 ## Styles
