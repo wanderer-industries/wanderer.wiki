@@ -16,7 +16,7 @@ General guidelines that should be followed throughout the project.
 In the project, we use [PrimeReact](https://primereact.org/) as the base for components and styles. This means that all buttons, checkboxes, and other UI elements should be taken from there.
 
 #### Example
-```tsx
+```typescript
 // Correct
 import { Button } from 'primereact/button';
 
@@ -50,7 +50,7 @@ end
     color: red;
 }
 ```
-```tsx
+```typescript
 // MyComponent.tsx
 import styles from './MyComponent.module.scss';
 
@@ -61,7 +61,7 @@ const MyComponent = () => <div className={styles.myComponent}>Hello</div>;
 A `*.module.scss` file should only be related to a single component.
 
 #### Example
-```tsx
+```typescript
 // Correct
 import styles from './MyComponent.module.scss';
 const MyComponent = () => <div className={styles.myComponent}>Hello</div>;
