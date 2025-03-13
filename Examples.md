@@ -51,9 +51,9 @@ end
 ```
 ```typescript
 // MyComponent.tsx
-import styles from './MyComponent.module.scss';
+import 'MyComponent.scss';
 
-const MyComponent = () => <div className={styles.myComponent}>Hello</div>;
+const MyComponent = () => <div className="MyClass">Hello</div>;
 ```
 
 ### SCSS Modules Should Be Bound to One File
