@@ -1,3 +1,5 @@
+Review general rules [here](https://github.com/wanderer-industries/wanderer/wiki/Dev-process-&-best-practices#styles) first
+
 1. Use Tailwind first approach (https://tailwindcss.com, think twice before bring any custom styles in project.
 2. Use scss modules: Component.module.scss (check 1 before creating it)
 3. Use tailwind colors pallete: https://tailwindcss.com/docs/colors
