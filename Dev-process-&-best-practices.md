@@ -48,6 +48,9 @@
 7. Avoid long components (more than 250 lines).
 8. Remove unused imports (`Ctrl+Alt+O` in WebStorm).
 9. Keep your component files clean. If a component is complete, move `hooks/helpers/constants` to a separate file.
+10. Avoid using setTimeout, leave a proper comment why it's needed in code.
+11. No pass refs into props, except imperativeHandlers
+12. Prefer callbacks with no deps, use refs
 
 ### Folder and File Structure
 
