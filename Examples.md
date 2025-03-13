@@ -51,9 +51,8 @@ end
 ```
 ```typescript
 // MyComponent.tsx
-import 'MyComponent.scss';
-
-const MyComponent = () => <div className="MyClass">Hello</div>;
+import styles from './MyComponent.module.scss';
+const MyComponent = () => <div className={styles.myComponent}>Hello</div>;
 ```
 
 ### SCSS Modules Should Be Bound to One File
@@ -66,8 +65,8 @@ import styles from './MyComponent.module.scss';
 const MyComponent = () => <div className={styles.myComponent}>Hello</div>;
 
 // Incorrect
-import styles from './Global.module.scss';
-const MyComponent = () => <div className={styles.someOtherClass}>Hello</div>;
+import 'someGlobalFile.scss';
+const MyComponent = () => <div className="someOtherClass">Hello</div>;
 ```
 
 ### Avoid Creating SCSS Files for Hooks
